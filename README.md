@@ -1,7 +1,6 @@
 # Task 4 – To-Do Web Application
 
 This project was developed as part of my Web Development Internship at SkillCraft Technology.
-
 The application helps users organize and manage daily tasks efficiently through a simple and interactive interface.
 
 ## Features
@@ -13,5 +12,4 @@ The application helps users organize and manage daily tasks efficiently through 
 
 ## Technologies Used
 HTML | CSS | JavaScript
-
 This project strengthened my understanding of JavaScript interactivity, event handling, and building dynamic web applications.
