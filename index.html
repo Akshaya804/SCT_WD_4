@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>To-Do Web App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="top">
+      <div>
+        <h1>To-Do Web App</h1>
+        <p class="sub">Add • Edit • Complete • Date & Time • Save</p>
+      </div>
+
+      <div class="filters">
+        <button class="chip active" data-filter="all">All</button>
+        <button class="chip" data-filter="active">Active</button>
+        <button class="chip" data-filter="done">Completed</button>
+      </div>
+    </header>
+
+    <section class="card">
+      <form id="taskForm" class="form">
+        <input id="taskText" type="text" placeholder="Add a new task..." autocomplete="off" />
+        <input id="taskDate" type="date" />
+        <input id="taskTime" type="time" />
+        <button type="submit" class="btn primary">Add</button>
+      </form>
+
+      <div class="bar">
+        <div class="left">
+          <span id="countText">0 tasks</span>
+        </div>
+        <div class="right">
+          <button id="clearDone" class="btn ghost">Clear Completed</button>
+          <button id="clearAll" class="btn danger">Clear All</button>
+        </div>
+      </div>
+
+      <ul id="taskList" class="list"></ul>
+      <div id="emptyState" class="empty">No tasks yet. Add one above 👆</div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
